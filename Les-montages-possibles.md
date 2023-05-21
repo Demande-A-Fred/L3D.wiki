@@ -1,3 +1,8 @@
+Vous retrouverez ici les différents montages possible avec ou sans alimentation\
+Vous retrouverez aussi les détails de chaque option
+
+**Dans le cas où vous n'utilisez pas d'alimentation, donc par port Usb, veillez à ne pas utiliser trop de Leds (6 à 8) afin de ne pas surcharger la sortie 5V de la carte et risquer de la griller**
+
 ### Led Strip WS2812B sans alimentation (6/8 Leds) | par Usb uniquement
 Pin 2 utilisée pour le signal Data vers le Led Strip
 ![alt](https://github.com/Demande-A-Fred/L3D/blob/main/Img/Led_Usb_bb.jpg)
