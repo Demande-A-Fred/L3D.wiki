@@ -20,6 +20,8 @@ Cliquer sur "Connecter"\
 Choisir la carte "CP2102...."\
 Puis choisir "INSTALL L3D"
 
+**Sur certaines cartes il est parfois nécessaire d'appuyer sur le bouton BOOT pour la forcer en mode flashage. On peut lâcher l'appui du bouton quand les pourcentages de flashage progressent.**
+
 # Régler le Wifi
 À la fin du flashage le Web Tool va vous proposer de régler la carte sur votre Wifi.
 
